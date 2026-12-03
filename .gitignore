@@ -1,0 +1,52 @@
+# Dependencies and caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.cache/
+.DS_Store
+*.tsbuildinfo
+
+# Secrets — never commit keys, tokens, or local env files
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+credentials.json
+secrets/
+
+# Generated media and renders
+out/
+template/out/
+mix_work/
+qc_frames/
+preview*/
+keyframes/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+
+# Generated / user-provided runtime assets
+template/public/narration.mp3
+template/public/bgm.mp3
+template/public/bgm/
+template/public/capture*.png
+template/public/*-tall.png
+template/public/fonts/*
+!template/public/fonts/.gitkeep
+template/public/sfx/*.wav
+template/public/sfx/*.mp3
+
+# Logs and editor junk
+*.log
+.idea/
+.vscode/
+.remotion/

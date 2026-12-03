@@ -1,0 +1,16 @@
+export const theme = {
+  paper: '#F3EEE4',
+  ink: '#1C1712',
+  inkSoft: '#5C554C',
+  inkMute: '#8A7F74',
+  accent: '#D4522F',
+  accentDeep: '#9C3518',
+  gold: '#E8B86D',
+  goldSoft: '#F3D7A0',
+  pine: '#2C4F48',
+  card: 'rgba(255, 252, 247, 0.86)',
+  cardSolid: '#FFFCF7',
+  line: 'rgba(28, 23, 18, 0.08)',
+  shadow: '0 28px 70px rgba(40, 24, 12, 0.14)',
+  shadowSoft: '0 16px 40px rgba(40, 24, 12, 0.10)',
+} as const;

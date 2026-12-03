@@ -1,0 +1,458 @@
+{
+  "fps": 30,
+  "durationInFrames": 1783,
+  "durationSeconds": 59.42,
+  "source": "placeholder-proportional",
+  "note": "Replace this file by running scripts/gen_minimax_tts.py. Values here are estimated for preview only.",
+  "beats": [
+    {
+      "index": 1,
+      "type": "hook",
+      "label": "痛点",
+      "start": 0.32,
+      "end": 6.96,
+      "duration": 6.64
+    },
+    {
+      "index": 2,
+      "type": "compare",
+      "label": "对比",
+      "start": 7.12,
+      "end": 16.82,
+      "duration": 9.7
+    },
+    {
+      "index": 3,
+      "type": "browser",
+      "label": "抓素材",
+      "start": 16.98,
+      "end": 26.92,
+      "duration": 9.94
+    },
+    {
+      "index": 4,
+      "type": "points",
+      "label": "卡片",
+      "start": 27.08,
+      "end": 36.8,
+      "duration": 9.72
+    },
+    {
+      "index": 5,
+      "type": "waveform",
+      "label": "声效",
+      "start": 36.96,
+      "end": 46.8,
+      "duration": 9.84
+    },
+    {
+      "index": 6,
+      "type": "close",
+      "label": "总结",
+      "start": 46.96,
+      "end": 57.02,
+      "duration": 10.06
+    }
+  ],
+  "words": [
+    {
+      "text": "做",
+      "start": 0.32,
+      "end": 0.593,
+      "beat": 1,
+      "clause": 1
+    },
+    {
+      "text": "AI",
+      "start": 0.593,
+      "end": 0.92,
+      "beat": 1,
+      "clause": 1
+    },
+    {
+      "text": "自媒体",
+      "start": 0.92,
+      "end": 1.616,
+      "beat": 1,
+      "clause": 1
+    },
+    {
+      "text": "最耗时间的",
+      "start": 1.736,
+      "end": 2.896,
+      "beat": 1,
+      "clause": 2
+    },
+    {
+      "text": "其实不是",
+      "start": 2.896,
+      "end": 3.824,
+      "beat": 1,
+      "clause": 2
+    },
+    {
+      "text": "写稿",
+      "start": 3.824,
+      "end": 4.288,
+      "beat": 1,
+      "clause": 2
+    },
+    {
+      "text": "而是",
+      "start": 4.408,
+      "end": 4.872,
+      "beat": 1,
+      "clause": 3
+    },
+    {
+      "text": "找素材",
+      "start": 4.872,
+      "end": 5.568,
+      "beat": 1,
+      "clause": 3
+    },
+    {
+      "text": "做动效",
+      "start": 5.568,
+      "end": 6.264,
+      "beat": 1,
+      "clause": 3
+    },
+    {
+      "text": "对字幕",
+      "start": 6.264,
+      "end": 6.96,
+      "beat": 1,
+      "clause": 3
+    },
+    {
+      "text": "以前一条",
+      "start": 7.12,
+      "end": 8.026,
+      "beat": 2,
+      "clause": 1
+    },
+    {
+      "text": "片子",
+      "start": 8.026,
+      "end": 8.479,
+      "beat": 2,
+      "clause": 1
+    },
+    {
+      "text": "找人剪",
+      "start": 8.599,
+      "end": 9.279,
+      "beat": 2,
+      "clause": 2
+    },
+    {
+      "text": "要几百块",
+      "start": 9.279,
+      "end": 10.185,
+      "beat": 2,
+      "clause": 2
+    },
+    {
+      "text": "海外",
+      "start": 10.305,
+      "end": 10.758,
+      "beat": 2,
+      "clause": 3
+    },
+    {
+      "text": "API",
+      "start": 10.758,
+      "end": 11.077,
+      "beat": 2,
+      "clause": 3
+    },
+    {
+      "text": "也得几十块",
+      "start": 11.077,
+      "end": 12.21,
+      "beat": 2,
+      "clause": 3
+    },
+    {
+      "text": "现在",
+      "start": 12.33,
+      "end": 12.783,
+      "beat": 2,
+      "clause": 4
+    },
+    {
+      "text": "开源社区已经",
+      "start": 12.783,
+      "end": 14.142,
+      "beat": 2,
+      "clause": 4
+    },
+    {
+      "text": "把整套流程",
+      "start": 14.142,
+      "end": 15.274,
+      "beat": 2,
+      "clause": 4
+    },
+    {
+      "text": "打包成了",
+      "start": 15.274,
+      "end": 16.18,
+      "beat": 2,
+      "clause": 4
+    },
+    {
+      "text": "Agent Skill",
+      "start": 16.18,
+      "end": 16.82,
+      "beat": 2,
+      "clause": 4
+    },
+    {
+      "text": "其实就三步",
+      "start": 16.98,
+      "end": 18.095,
+      "beat": 3,
+      "clause": 1
+    },
+    {
+      "text": "第一步",
+      "start": 18.215,
+      "end": 18.884,
+      "beat": 3,
+      "clause": 2
+    },
+    {
+      "text": "让浏览器",
+      "start": 18.884,
+      "end": 19.777,
+      "beat": 3,
+      "clause": 2
+    },
+    {
+      "text": "自己去抓",
+      "start": 19.777,
+      "end": 20.669,
+      "beat": 3,
+      "clause": 2
+    },
+    {
+      "text": "GitHub",
+      "start": 20.789,
+      "end": 21.104,
+      "beat": 3,
+      "clause": 3
+    },
+    {
+      "text": "或官网",
+      "start": 21.104,
+      "end": 21.773,
+      "beat": 3,
+      "clause": 3
+    },
+    {
+      "text": "的真实页面",
+      "start": 21.773,
+      "end": 22.888,
+      "beat": 3,
+      "clause": 3
+    },
+    {
+      "text": "放大看清楚",
+      "start": 23.008,
+      "end": 24.123,
+      "beat": 3,
+      "clause": 4
+    },
+    {
+      "text": "把重点标出来",
+      "start": 24.123,
+      "end": 25.462,
+      "beat": 3,
+      "clause": 4
+    },
+    {
+      "text": "不用担心版权",
+      "start": 25.582,
+      "end": 26.92,
+      "beat": 3,
+      "clause": 5
+    },
+    {
+      "text": "第二步",
+      "start": 27.08,
+      "end": 27.755,
+      "beat": 4,
+      "clause": 1
+    },
+    {
+      "text": "用",
+      "start": 27.755,
+      "end": 28.02,
+      "beat": 4,
+      "clause": 1
+    },
+    {
+      "text": "Remotion",
+      "start": 28.02,
+      "end": 28.338,
+      "beat": 4,
+      "clause": 1
+    },
+    {
+      "text": "把文字做成",
+      "start": 28.458,
+      "end": 29.583,
+      "beat": 4,
+      "clause": 2
+    },
+    {
+      "text": "杂志感卡片",
+      "start": 29.583,
+      "end": 30.708,
+      "beat": 4,
+      "clause": 2
+    },
+    {
+      "text": "再配上弹性动效",
+      "start": 30.828,
+      "end": 32.404,
+      "beat": 4,
+      "clause": 3
+    },
+    {
+      "text": "和逐字高亮字幕",
+      "start": 32.404,
+      "end": 33.979,
+      "beat": 4,
+      "clause": 3
+    },
+    {
+      "text": "不像",
+      "start": 34.099,
+      "end": 34.549,
+      "beat": 4,
+      "clause": 4
+    },
+    {
+      "text": "营销号大白字",
+      "start": 34.549,
+      "end": 35.9,
+      "beat": 4,
+      "clause": 4
+    },
+    {
+      "text": "那么廉价",
+      "start": 35.9,
+      "end": 36.8,
+      "beat": 4,
+      "clause": 4
+    },
+    {
+      "text": "第三步",
+      "start": 36.96,
+      "end": 37.637,
+      "beat": 5,
+      "clause": 1
+    },
+    {
+      "text": "接上更像真人的语音",
+      "start": 37.637,
+      "end": 39.669,
+      "beat": 5,
+      "clause": 1
+    },
+    {
+      "text": "再配上",
+      "start": 39.789,
+      "end": 40.466,
+      "beat": 5,
+      "clause": 2
+    },
+    {
+      "text": "轻音乐",
+      "start": 40.466,
+      "end": 41.143,
+      "beat": 5,
+      "clause": 2
+    },
+    {
+      "text": "人一说话",
+      "start": 41.263,
+      "end": 42.166,
+      "beat": 5,
+      "clause": 3
+    },
+    {
+      "text": "背景音就轻轻压下去",
+      "start": 42.166,
+      "end": 44.197,
+      "beat": 5,
+      "clause": 3
+    },
+    {
+      "text": "停顿再抬起来",
+      "start": 44.197,
+      "end": 45.551,
+      "beat": 5,
+      "clause": 3
+    },
+    {
+      "text": "听着更自然",
+      "start": 45.671,
+      "end": 46.8,
+      "beat": 5,
+      "clause": 4
+    },
+    {
+      "text": "你看的",
+      "start": 46.96,
+      "end": 47.637,
+      "beat": 6,
+      "clause": 1
+    },
+    {
+      "text": "这条样片",
+      "start": 47.637,
+      "end": 48.539,
+      "beat": 6,
+      "clause": 1
+    },
+    {
+      "text": "从抓网页到配音混音",
+      "start": 48.659,
+      "end": 50.689,
+      "beat": 6,
+      "clause": 2
+    },
+    {
+      "text": "都是代码自动跑完的",
+      "start": 50.689,
+      "end": 52.72,
+      "beat": 6,
+      "clause": 2
+    },
+    {
+      "text": "这种不出镜的质感",
+      "start": 52.84,
+      "end": 54.644,
+      "beat": 6,
+      "clause": 3
+    },
+    {
+      "text": "你打几分",
+      "start": 54.644,
+      "end": 55.547,
+      "beat": 6,
+      "clause": 3
+    },
+    {
+      "text": "评论区告诉我",
+      "start": 55.667,
+      "end": 57.02,
+      "beat": 6,
+      "clause": 4
+    }
+  ]
+}

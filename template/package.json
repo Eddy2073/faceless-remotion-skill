@@ -1,0 +1,17 @@
+{
+  "name": "faceless-remotion-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original 9:16 magazine-card Remotion templates. Depends on Remotion (Remotion License, not MIT) — see ../THIRD_PARTY_NOTICES.md.",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render FacelessVideo out/raw.mp4 --gl=angle"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.369",
+    "@remotion/fonts": "4.0.369",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.369"
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "fps": 30,
+  "kicker": "开源自动剪辑 · 实测",
+  "leadInSeconds": 0.32,
+  "gapSeconds": 0.16,
+  "tailOutSeconds": 2.4,
+  "voice": {
+    "model": "speech-2.8-hd",
+    "voiceId": "Chinese (Mandarin)_Sincere_Adult",
+    "speed": 1.04
+  },
+  "beats": [
+    {
+      "id": 1,
+      "type": "hook",
+      "label": "痛点",
+      "narration": "做 AI 自媒体，最耗时间的其实不是写稿，<#0.14#>而是找素材、做动效、对字幕。",
+      "tokens": [
+        {
+          "clause": 1,
+          "text": "做"
+        },
+        {
+          "clause": 1,
+          "text": "AI"
+        },
+        {
+          "clause": 1,
+          "text": "自媒体"
+        },
+        {
+          "clause": 2,
+          "text": "最耗时间的"
+        },
+        {
+          "clause": 2,
+          "text": "其实不是"
+        },
+        {
+          "clause": 2,
+          "text": "写稿"
+        },
+        {
+          "clause": 3,
+          "text": "而是"
+        },
+        {
+          "clause": 3,
+          "text": "找素材"
+        },
+        {
+          "clause": 3,
+          "text": "做动效"
+        },
+        {
+          "clause": 3,
+          "text": "对字幕"
+        }
+      ],
+      "eyebrow": "最耗时间的，不是写稿",
+      "titleLines": [
+        "做 AI 自媒体，",
+        "最耗时间的从来不是写稿，"
+      ],
+      "highlight": "而是这三件事。",
+      "pills": [
+        "找素材",
+        "做动效",
+        "对字幕"
+      ],
+      "previewLabel": "流程预览",
+      "previewSteps": [
+        "成本对比",
+        "抓取实拍",
+        "杂志卡片",
+        "专业混音"
+      ],
+      "stats": [
+        {
+          "k": "出镜",
+          "v": "全程无需"
+        },
+        {
+          "k": "成本",
+          "v": "大约 ¥0.15"
+        },
+        {
+          "k": "时长",
+          "v": "约 50 秒"
+        },
+        {
+          "k": "方式",
+          "v": "开源 Skill"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "compare",
+      "label": "对比",
+      "narration": "以前一条片子，找人剪要几百块，海外 API 也得几十块。<#0.16#>现在开源社区已经把整套流程打包成了 Agent Skill。",
+      "tokens": [
+        {
+          "clause": 1,
+          "text": "以前一条"
+        },
+        {
+          "clause": 1,
+          "text": "片子"
+        },
+        {
+          "clause": 2,
+          "text": "找人剪"
+        },
+        {
+          "clause": 2,
+          "text": "要几百块"
+        },
+        {
+          "clause": 3,
+          "text": "海外"
+        },
+        {
+          "clause": 3,
+          "text": "API"
+        },
+        {
+          "clause": 3,
+          "text": "也得几十块"
+        },
+        {
+          "clause": 4,
+          "text": "现在"
+        },
+        {
+          "clause": 4,
+          "text": "开源社区已经"
+        },
+        {
+          "clause": 4,
+          "text": "把整套流程"
+        },
+        {
+          "clause": 4,
+          "text": "打包成了"
+        },
+        {
+          "clause": 4,
+          "text": "Agent Skill"
+        }
+      ],
+      "eyebrow": "成本，被重写了",
+      "title": "一条片子，两种代价",
+      "leftTitle": "传统方案",
+      "leftRows": [
+        {
+          "label": "外包剪辑",
+          "value": "¥300+"
+        },
+        {
+          "label": "付费 API",
+          "value": "¥30+"
+        },
+        {
+          "label": "制作耗时",
+          "value": "3 小时"
+        }
+      ],
+      "rightTitle": "开源 Skill 方案",
+      "rightEyebrow": "单条约",
+      "rightValuePrefix": "¥",
+      "rightValueNumber": 0.15,
+      "rightSub": "全自动 {n} 分钟出片",
+      "rightCountTo": 2,
+      "badge": "成本 ↓ 99%",
+      "footerLabel": "实测对比",
+      "footer": "以前动辄几百块，现在大约一毛五"
+    },
+    {
+      "id": 3,
+      "type": "browser",
+      "label": "抓素材",
+      "narration": "其实就三步。<#0.12#>第一步，让浏览器自己去抓 GitHub 或官网的真实页面，放大看清楚，把重点标出来，不用担心版权。",
+      "tokens": [
+        {
+          "clause": 1,
+          "text": "其实就三步"
+        },
+        {
+          "clause": 2,
+          "text": "第一步"
+        },
+        {
+          "clause": 2,
+          "text": "让浏览器"
+        },
+        {
+          "clause": 2,
+          "text": "自己去抓"
+        },
+        {
+          "clause": 3,
+          "text": "GitHub"
+        },
+        {
+          "clause": 3,
+          "text": "或官网"
+        },
+        {
+          "clause": 3,
+          "text": "的真实页面"
+        },
+        {
+          "clause": 4,
+          "text": "放大看清楚"
+        },
+        {
+          "clause": 4,
+          "text": "把重点标出来"
+        },
+        {
+          "clause": 5,
+          "text": "不用担心版权"
+        }
+      ],
+      "image": "capture.png",
+      "address": "github.com/remotion-dev/skills",
+      "caption": "真实网页原素材  ·  双焦点自动高亮",
+      "imageAspect": 1.25,
+      "highlights": [
+        {
+          "fromFrame": 18,
+          "toFrame": 110,
+          "left": "4.2%",
+          "top": "41.0%",
+          "width": "50%",
+          "height": "4.0%",
+          "label": "真实页面",
+          "labelAt": "right"
+        },
+        {
+          "fromFrame": 110,
+          "toFrame": 999,
+          "left": "5.4%",
+          "top": "54.85%",
+          "width": "16.8%",
+          "height": "2.75%",
+          "label": "核心命令",
+          "labelAt": "right"
+        }
+      ],
+      "kenBurns": {
+        "frames": [
+          0,
+          18,
+          96,
+          124,
+          170
+        ],
+        "scale": [
+          1.18,
+          1.36,
+          1.38,
+          2.45,
+          2.62
+        ],
+        "cx": [
+          0.3,
+          0.292,
+          0.292,
+          0.138,
+          0.138
+        ],
+        "cy": [
+          0.28,
+          0.43,
+          0.43,
+          0.5622,
+          0.5622
+        ],
+        "viewCY": [
+          0.36,
+          0.36,
+          0.36,
+          0.42,
+          0.42
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "type": "points",
+      "label": "卡片",
+      "narration": "第二步，用 Remotion 把文字做成杂志感卡片，再配上弹性动效和逐字高亮字幕，不像营销号大白字那么廉价。",
+      "tokens": [
+        {
+          "clause": 1,
+          "text": "第二步"
+        },
+        {
+          "clause": 1,
+          "text": "用"
+        },
+        {
+          "clause": 1,
+          "text": "Remotion"
+        },
+        {
+          "clause": 2,
+          "text": "把文字做成"
+        },
+        {
+          "clause": 2,
+          "text": "杂志感卡片"
+        },
+        {
+          "clause": 3,
+          "text": "再配上弹性动效"
+        },
+        {
+          "clause": 3,
+          "text": "和逐字高亮字幕"
+        },
+        {
+          "clause": 4,
+          "text": "不像"
+        },
+        {
+          "clause": 4,
+          "text": "营销号大白字"
+        },
+        {
+          "clause": 4,
+          "text": "那么廉价"
+        }
+      ],
+      "eyebrow": "第二步  ·  把文字变成画面",
+      "title": "杂志级信息卡片",
+      "items": [
+        {
+          "no": "01",
+          "title": "杂志感排版",
+          "desc": "衬线标题、层级与留白，像封面不是海报"
+        },
+        {
+          "no": "02",
+          "title": "Spring 弹性动效",
+          "desc": "入场带过冲与回弹，转场干净不跳切"
+        },
+        {
+          "no": "03",
+          "title": "词级精准字幕",
+          "desc": "按时间戳金色高亮，告别廉价大白字"
+        }
+      ],
+      "footer": "这三层同时做对，看起来就不像营销号"
+    },
+    {
+      "id": 5,
+      "type": "waveform",
+      "label": "声效",
+      "narration": "第三步，接上更像真人的语音，再配上轻音乐。<#0.14#>人一说话，背景音就轻轻压下去，停顿再抬起来，听着更自然。",
+      "tokens": [
+        {
+          "clause": 1,
+          "text": "第三步"
+        },
+        {
+          "clause": 1,
+          "text": "接上更像真人的语音"
+        },
+        {
+          "clause": 2,
+          "text": "再配上"
+        },
+        {
+          "clause": 2,
+          "text": "轻音乐"
+        },
+        {
+          "clause": 3,
+          "text": "人一说话"
+        },
+        {
+          "clause": 3,
+          "text": "背景音就轻轻压下去"
+        },
+        {
+          "clause": 3,
+          "text": "停顿再抬起来"
+        },
+        {
+          "clause": 4,
+          "text": "听着更自然"
+        }
+      ],
+      "eyebrow": "第三步  ·  听感拉齐专业播客",
+      "title": "人声闪避，自动混音",
+      "badges": [
+        {
+          "k": "-16 LUFS",
+          "v": "听感更稳"
+        },
+        {
+          "k": "Ducking",
+          "v": "人声自动闪避"
+        },
+        {
+          "k": "Word TS",
+          "v": "词级时间戳对齐"
+        }
+      ],
+      "footer": "说话时背景音轻轻压下去，停顿再抬起来"
+    },
+    {
+      "id": 6,
+      "type": "close",
+      "label": "总结",
+      "narration": "你看的这条样片，从抓网页到配音混音，都是代码自动跑完的。<#0.16#>这种不出镜的质感，你打几分？评论区告诉我。",
+      "tokens": [
+        {
+          "clause": 1,
+          "text": "你看的"
+        },
+        {
+          "clause": 1,
+          "text": "这条样片"
+        },
+        {
+          "clause": 2,
+          "text": "从抓网页到配音混音"
+        },
+        {
+          "clause": 2,
+          "text": "都是代码自动跑完的"
+        },
+        {
+          "clause": 3,
+          "text": "这种不出镜的质感"
+        },
+        {
+          "clause": 3,
+          "text": "你打几分"
+        },
+        {
+          "clause": 4,
+          "text": "评论区告诉我"
+        }
+      ],
+      "eyebrow": "完整流程 · 代码自动跑完",
+      "title": "这样的无出镜质感，",
+      "highlight": "能打几分？",
+      "score": 9.8,
+      "scoreOutOf": 10,
+      "prompt": "评论区告诉我",
+      "tags": [
+        "抓网页",
+        "自动配音",
+        "混音出片"
+      ]
+    }
+  ]
+}
